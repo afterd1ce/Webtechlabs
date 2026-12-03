@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЛР03 — Идеи «Лайк за мысль» 💡</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>💡 Лайк за мысль</h1>
+    <p class="subtitle">Платформа для сбора и ранжирования идей</p>
+  </header>
+
+  <main class="app-main">
+    <section class="toolbar">
+      <div class="field">
+        <label for="search">Поиск идеи</label>
+        <input id="search" type="search" placeholder="Введите название…" autocomplete="off" />
+      </div>
+
+      <div class="field">
+        <label for="status">Статус</label>
+        <select id="status">
+          <option value="">Все</option>
+          <option value="new">Новые</option>
+          <option value="approved">Одобренные</option>
+          <option value="rejected">Отклонённые</option>
+        </select>
+      </div>
+
+      <button id="refresh" class="btn btn-primary" type="button">
+        🔄 Обновить (без кэша)
+      </button>
+    </section>
+
+    <div class="status-bar">
+      <span id="loading-indicator" class="loading-indicator" hidden>
+        <span class="spinner" aria-hidden="true"></span>
+        Загрузка…
+      </span>
+      <span id="cache-indicator" class="cache-indicator" hidden>⚡ Из кэша</span>
+    </div>
+
+    <section id="content" class="content" aria-live="polite">
+      <!-- сюда рендерится состояние -->
+    </section>
+
+    <nav class="pagination">
+      <button id="prev" class="btn" type="button">← Назад</button>
+      <span id="page-info" class="page-info">Страница 1</span>
+      <button id="next" class="btn" type="button">Вперёд →</button>
+    </nav>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
