@@ -8,8 +8,8 @@ datasource db {
 }
 
 model User {
-  id           Int     @id @default(autoincrement())
-  email        String  @unique
+  id           Int    @id @default(autoincrement())
+  email        String @unique
   passwordHash String
   ideas        Idea[]
 }
@@ -19,6 +19,7 @@ model Idea {
   title   String
   status  String @default("new")
   votes   Int    @default(0)
-  owner   User   @relation(fields: [ownerId], references: [id])
+  tags    String @default("[]")
   ownerId Int
+  owner   User   @relation(fields: [ownerId], references: [id])
 }

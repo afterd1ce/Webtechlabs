@@ -1,6 +1,0 @@
-node_modules/
-.env
-*.db
-# local env files that must never be committed
-**/.env
-**/.env.local
