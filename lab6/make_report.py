@@ -98,7 +98,7 @@ p("Выполнил:", align="right", space_after=2)
 p("Студент 4 курса, группы АС-66", align="right", space_after=2)
 p("Лысюк Р. А.", align="right", space_after=30)
 p("Проверил:", align="right", space_after=2)
-p("Савчук Ю. Н.", align="right", space_after=110)
+p("Никитин С. К.", align="right", space_after=110)
 p("Брест 2026", align="center")
 doc.add_page_break()
 
