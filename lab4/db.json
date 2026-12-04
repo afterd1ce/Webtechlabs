@@ -1,0 +1,147 @@
+{
+  "ideas": [
+    {
+      "id": "3",
+      "title": "Электронный документооборот без бумаги",
+      "status": "approved",
+      "tags": [
+        "ecm",
+        "process"
+      ],
+      "votes": 88
+    },
+    {
+      "id": "4",
+      "title": "Мобильное приложение для пропускного режима",
+      "status": "rejected",
+      "tags": [
+        "mobile",
+        "security"
+      ],
+      "votes": 3
+    },
+    {
+      "id": "5",
+      "title": "Внутренний маркетплейс для обмена оборудованием",
+      "status": "new",
+      "tags": [
+        "marketplace",
+        "internal"
+      ],
+      "votes": 25
+    },
+    {
+      "id": "6",
+      "title": "Автоматическая генерация отчётов по спринтам",
+      "status": "approved",
+      "tags": [
+        "reporting",
+        "agile"
+      ],
+      "votes": 56
+    },
+    {
+      "id": "7",
+      "title": "Геймификация системы KPI",
+      "status": "new",
+      "tags": [
+        "gamification",
+        "hr"
+      ],
+      "votes": 31
+    },
+    {
+      "id": "8",
+      "title": "Чат-поддержка для сотрудников 24/7",
+      "status": "rejected",
+      "tags": [
+        "support",
+        "chatbot"
+      ],
+      "votes": 12
+    },
+    {
+      "id": "9",
+      "title": "Единый календарь корпоративных событий",
+      "status": "approved",
+      "tags": [
+        "calendar",
+        "events"
+      ],
+      "votes": 47
+    },
+    {
+      "id": "10",
+      "title": "Платформа для обмена знаниями (wiki)",
+      "status": "new",
+      "tags": [
+        "wiki",
+        "knowledge"
+      ],
+      "votes": 64
+    },
+    {
+      "id": "11",
+      "title": "Автоматизация закупок канцелярии",
+      "status": "new",
+      "tags": [
+        "procurement"
+      ],
+      "votes": 9
+    },
+    {
+      "id": "12",
+      "title": "Опросы вовлечённости с аналитикой",
+      "status": "approved",
+      "tags": [
+        "survey",
+        "analytics"
+      ],
+      "votes": 38
+    },
+    {
+      "id": "13",
+      "title": "Интеграция с внешними календарями",
+      "status": "rejected",
+      "tags": [
+        "integration"
+      ],
+      "votes": 5
+    },
+    {
+      "id": "14",
+      "title": "Микросервис уведомлений с настройками",
+      "status": "new",
+      "tags": [
+        "notifications",
+        "microservices"
+      ],
+      "votes": 21
+    },
+    {
+      "id": "15",
+      "title": "Библиотека UI-компонентов компании",
+      "status": "approved",
+      "tags": [
+        "design-system",
+        "frontend"
+      ],
+      "votes": 73
+    },
+    {
+      "title": "Тестовая идея для проверки",
+      "status": "approved",
+      "votes": 0,
+      "tags": [],
+      "id": "N2-dh1VWuFM"
+    },
+    {
+      "title": "sd",
+      "status": "approved",
+      "votes": 0,
+      "tags": [],
+      "id": "bP_SxLEnM70"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
